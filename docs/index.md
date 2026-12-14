@@ -64,7 +64,7 @@ docs/
 
 ### Contributing
 - **[CONTRIBUTING.md](../CONTRIBUTING.md)** - How to contribute code
-- **[guides/agents.md](guides/agents.md)** - Developer guidelines and code style
+- **[AGENTS.md](../AGENTS.md)** - Developer guidelines and code style
 
 ### Technical Documentation
 - **[concepts/technical-spec.md](concepts/technical-spec.md)** - Complete technical specification

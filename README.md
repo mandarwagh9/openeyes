@@ -236,8 +236,8 @@ Apache 2.0 — see [LICENSE](LICENSE)
 ## Acknowledgments
 
 - [Ultralytics](https://ultralytics.com) — YOLO models
-- [MediaPipe](https://google.google.dev/mediapipe) — Face, gesture, pose models
-- [Depth Anything](https://github.com/DepthAnything/Depth-Anything-V3) — Depth estimation
+- [MediaPipe](https://developers.google.com/mediapipe) — Face, gesture, pose models
+- [Depth Anything](https://github.com/ByteDance-Seed/Depth-Anything-3) — Depth estimation
 - [ByteTrack](https://github.com/ifzhang/ByteTrack) — Object tracking
 - [NVIDIA](https://nvidia.com) — TensorRT, Jetson platform
 
