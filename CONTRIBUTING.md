@@ -13,8 +13,6 @@ Thank you for your interest in contributing to OpenEyes! This document will help
 
 ## Code of Conduct
 
-By participating in this project, you agree to abide by our [Code of Conduct](CODE_OF_CONDUCT.md).
-
 - Be respectful and inclusive
 - Welcome newcomers
 - Accept constructive criticism gracefully
@@ -323,7 +321,6 @@ python -m benchmarks.run_benchmarks --all
 
 Contributors will be recognized in:
 
-- [CONTRIBUTORS.md](CONTRIBUTORS.md)
 - Release notes
 - GitHub profile
 

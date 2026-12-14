@@ -2,7 +2,6 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import BentoCard from "../components/BentoCard.astro";
 import healthIcon from "../../assets/images/health-monitor.svg";
-import safetyIcon from "../../assets/images/safety-shield.svg";
 import TerminalPanel from "../components/TerminalPanel.astro";
 ---
 
@@ -55,11 +54,6 @@ import TerminalPanel from "../components/TerminalPanel.astro";
             <BentoCard title="GitHub Issues" iconSrc={healthIcon.src} iconAlt="Issues icon" className="col-span-1">
               <p class="bento-text text-muted">Report bugs or request features. Include hardware info and logs when possible.</p>
               <p class="bento-text" style="margin-top: var(--space-sm);"><a href="https://github.com/mandarwagh9/openeyes" target="_blank" rel="noreferrer">Open repository</a></p>
-            </BentoCard>
-
-            <BentoCard title="Community Chat" iconSrc={safetyIcon.src} iconAlt="Community icon" className="col-span-1">
-              <p class="bento-text text-muted">Coordinate on architecture, ROS2 integration, and field deployments.</p>
-              <p class="bento-text" style="margin-top: var(--space-sm);"><a href="https://discord.gg/openeyes" target="_blank" rel="noreferrer">Join discussion</a></p>
             </BentoCard>
           </div>
 

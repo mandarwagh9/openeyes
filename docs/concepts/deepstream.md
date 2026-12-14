@@ -148,4 +148,4 @@ gst-inspect-1.0 nvarguscamerasrc
 
 - [DeepStream SDK Documentation](https://docs.nvidia.com/metropolis/deepstream/dev-guide/)
 - [DeepStream-Yolo GitHub](https://github.com/marcoslucianops/DeepStream-Yolo)
-- [NVIDIA Jetson Platform](https://developer.nvidia.com/embedded/jetson)
+- [NVIDIA Jetson Platform](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/)

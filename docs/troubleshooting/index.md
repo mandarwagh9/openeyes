@@ -112,10 +112,6 @@ FileNotFoundError: models/yolov8n.pt not found
    # YOLOv8
    wget https://github.com/ultralytics/assets/releases/download/v0.0.0/yolov8n.pt
    mv yolov8n.pt models/
-   
-   # MiDaS
-   wget https://github.com/intel-isd/MiDaS/releases/download/v2.1/midas_v21_onnx.pt
-   mv midas_v21_onnx.pt models/depth_midas.pt
    ```
 
 2. Verify file exists:
