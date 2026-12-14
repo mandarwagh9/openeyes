@@ -244,5 +244,5 @@ Apache 2.0 — see [LICENSE](LICENSE)
 ---
 
 <p align="center">
-  If OpenEyes helps your work, please <a href="https://github.com/mandarwagh9/openeyes">star us</a> · <a href="https://discord.gg/openeyes">join Discord</a>
+  If OpenEyes helps your work, please <a href="https://github.com/mandarwagh9/openeyes">star us</a>
 </p>
