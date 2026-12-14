@@ -10,7 +10,6 @@
   <a href="https://github.com/mandarwagh9/openeyes/stargazers"><img src="https://img.shields.io/github/stars/mandarwagh9/openeyes?style=flat&color=ffffff" alt="Stars"></a>
   <a href="https://github.com/mandarwagh9/openeyes/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-green" alt="License"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.10+-blue" alt="Python"></a>
-  <a href="https://discord.gg/openeyes"><img src="https://img.shields.io/discord/123456789?color=5865F2&label=Discord" alt="Discord"></a>
 </p>
 
 ---
